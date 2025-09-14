@@ -1,0 +1,9 @@
+Task: Use access and refresh token
+
+
+backend:
+  database: mongoDB
+  User: name, email, password, refreshToken
+  apis : register, login, profile  refresh, logout 
+  package:  express, mongoose, cors, jwt, bcrypt
+
